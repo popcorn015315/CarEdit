@@ -115,7 +115,7 @@ enum DarkIconComposer {
             pixels[o + 2] = UInt8(Float(pixels[o + 2]) * a)
             pixels[o + 3] = UInt8(a * 255)
         }
-        return image(fromPremultiplied: pixels, side: side)
+        return Self.image(fromPremultiplied: pixels, side: side)
     }
 
     private static func smoothstep(_ lo: Float, _ hi: Float, _ v: Float) -> Float {
@@ -263,6 +263,6 @@ enum DarkIconComposer {
             queue.append((x, y + 1)); queue.append((x, y - 1))
         }
 
-        return image(fromPremultiplied: pixels, side: floodSide)
+        return Self.image(fromPremultiplied: pixels, side: floodSide)
     }
 }
