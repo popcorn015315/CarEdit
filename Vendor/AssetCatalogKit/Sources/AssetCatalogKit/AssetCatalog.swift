@@ -75,25 +75,25 @@ public enum AssetCatalogError: LocalizedError {
     public var errorDescription: String? {
         switch self {
         case .coreUINotAvailable:
-            return "此设备上的 CoreUI 私有接口不可用"
+            return "Giao diện CoreUI riêng trên máy này không dùng được"
         case .unableToOpenCatalog(let url):
-            return "无法打开资源目录 \(url.lastPathComponent)"
+            return "Không mở được thư mục tài nguyên \(url.lastPathComponent)"
         case .unableToOpenCatalogForWriting(let url):
-            return "无法以写入方式打开 \(url.lastPathComponent)"
+            return "Không mở được để ghi \(url.lastPathComponent)"
         case .unableToWriteCatalog(let url):
-            return "无法写回 \(url.lastPathComponent)"
+            return "Không ghi lại được \(url.lastPathComponent)"
         case .itemNotFoundInStorage:
-            return "在文件里找不到这个资源"
+            return "Không tìm thấy tài nguyên này trong file"
         case .failedToBuildRendition(let detail):
-            return "生成资源失败：\(detail)"
+            return "Tạo tài nguyên thất bại: \(detail)"
         case .failedToEncodeImage(let detail):
-            return "图片编码失败：\(detail)"
+            return "Mã hoá ảnh thất bại: \(detail)"
         case .appearanceSlotUnavailable(let detail):
-            return "无法写入外观槽位（\(detail)）"
+            return "App này không có ô icon tối trong Assets.car (file .car biên dịch kiểu cũ, không có thuộc tính appearance) nên IconEdit không ghi icon tối vào được. Cách vòng: sửa icon sáng, hoặc chờ app cập nhật có icon tối sẵn; app dùng PNG biểu tượng riêng thì sửa .car cũng có thể không hiệu quả. (\(detail))"
         case .appearanceRegistrationUnavailable:
-            return "当前系统 CoreUI 不支持写入 APPEARANCEKEYS"
+            return "CoreUI của hệ thống hiện tại không hỗ trợ ghi APPEARANCEKEYS"
         case .notAnImageRendition:
-            return "只有图片 / 图标资源可以添加外观变体"
+            return "Chỉ tài nguyên ảnh / biểu tượng mới thêm được biến thể ngoại hình"
         }
     }
 }
@@ -231,7 +231,7 @@ public final class Rendition {
     }
 
     public var idiom: String {
-        RenditionIdiom(namedLookup.key)?.description ?? "通用"
+        RenditionIdiom(namedLookup.key)?.description ?? "Chung"
     }
 
     /// Identifies the icon "slot" a rendition occupies — asset name + element / part /
@@ -253,7 +253,7 @@ public final class Rendition {
     }
 
     public var appearance: String {
-        RenditionAppearance(namedLookup.key)?.description ?? "任意"
+        RenditionAppearance(namedLookup.key)?.description ?? "Bất kỳ"
     }
 
     /// Raw numeric appearance slot of the rendition key (0 = Any, 1 = Dark, …).
@@ -318,14 +318,14 @@ public enum RenditionIdiom: CustomStringConvertible {
 
     public var description: String {
         switch self {
-        case .universal: return "通用"
+        case .universal: return "Chung"
         case .iphone: return "iPhone"
         case .ipad: return "iPad"
         case .tv: return "Apple TV"
         case .watch: return "Apple Watch"
         case .carPlay: return "CarPlay"
         case .macCatalyst: return "Mac Catalyst"
-        case .marketing: return "营销图"
+        case .marketing: return "Ảnh marketing"
         }
     }
 }
@@ -347,12 +347,12 @@ public enum RenditionAppearance: CustomStringConvertible {
 
     public var description: String {
         switch self {
-        case .any: return "任意"
-        case .dark: return "深色"
-        case .highContrast: return "高对比度"
-        case .highContrastDark: return "深色 · 高对比度"
-        case .light: return "浅色"
-        case .highContrastLight: return "浅色 · 高对比度"
+        case .any: return "Bất kỳ"
+        case .dark: return "Tối"
+        case .highContrast: return "Tương phản cao"
+        case .highContrastDark: return "Tối · Tương phản cao"
+        case .light: return "Sáng"
+        case .highContrastLight: return "Sáng · Tương phản cao"
         }
     }
 }
@@ -414,15 +414,15 @@ public enum RenditionType: Int, CaseIterable, Hashable, Codable {
 
     public var title: String {
         switch self {
-        case .image: return "图片"
-        case .icon: return "图标"
-        case .imageSet: return "图片集"
-        case .multiSizeImageSet: return "多尺寸图片集"
+        case .image: return "Ảnh"
+        case .icon: return "Biểu tượng"
+        case .imageSet: return "Bộ ảnh"
+        case .multiSizeImageSet: return "Bộ ảnh nhiều kích thước"
         case .pdf: return "PDF"
-        case .color: return "颜色"
-        case .svg: return "SVG 矢量图"
-        case .rawData: return "原始数据"
-        case .unknown: return "其他"
+        case .color: return "Màu"
+        case .svg: return "Ảnh vector SVG"
+        case .rawData: return "Dữ liệu gốc"
+        case .unknown: return "Khác"
         }
     }
 
@@ -560,7 +560,7 @@ public extension AssetCatalog {
         }
         guard !targets.isEmpty else {
             throw AssetCatalogError.failedToBuildRendition(
-                "重编 Assets.car 失败：没有可替换的图标 rendition（图标可能不在这个 .car 里）")
+                "Biên dịch lại Assets.car thất bại: không có rendition biểu tượng nào thay được (biểu tượng có thể không nằm trong .car này)")
         }
         // Internal links resolve to a shared pixel rendition; replacing
         // that pixel updates every link. Only convert links into
@@ -763,21 +763,21 @@ public extension AssetCatalog {
             canvasSize = donor.unslicedSize()
         }
         guard canvasSize.width > 0, canvasSize.height > 0 else {
-            throw AssetCatalogError.failedToBuildRendition("资源尺寸为 0")
+            throw AssetCatalogError.failedToBuildRendition("Kích thước tài nguyên bằng 0")
         }
         let renditionLayout = donor.type == 0
             ? Int16(truncatingIfNeeded: donor.subtype)
             : Int16(truncatingIfNeeded: donor.type)
 
         guard let generator = CSIGenerator(canvasSize: canvasSize, sliceCount: 1, layout: renditionLayout) else {
-            throw AssetCatalogError.failedToBuildRendition("CSIGenerator 初始化失败")
+            throw AssetCatalogError.failedToBuildRendition("Khởi tạo CSIGenerator thất bại")
         }
         guard let wrapper = CSIBitmapWrapper(pixelWidth: UInt32(canvasSize.width.rounded()),
                                             pixelHeight: UInt32(canvasSize.height.rounded())) else {
-            throw AssetCatalogError.failedToBuildRendition("CSIBitmapWrapper 初始化失败")
+            throw AssetCatalogError.failedToBuildRendition("Khởi tạo CSIBitmapWrapper thất bại")
         }
         guard let contextPointer = wrapper.bitmapContext() else {
-            throw AssetCatalogError.failedToBuildRendition("无法取得位图上下文")
+            throw AssetCatalogError.failedToBuildRendition("Không lấy được bitmap context")
         }
 
         let context = Unmanaged<CGContext>.fromOpaque(UnsafeRawPointer(contextPointer)).takeUnretainedValue()
@@ -800,7 +800,7 @@ public extension AssetCatalog {
         }
 
         guard let csi = generator.csiRepresentation(withCompression: true) else {
-            throw AssetCatalogError.failedToBuildRendition("CSI 数据生成失败")
+            throw AssetCatalogError.failedToBuildRendition("Tạo dữ liệu CSI thất bại")
         }
         return csi
     }
@@ -833,9 +833,9 @@ public struct AppearanceVariant: Hashable {
     /// 主屏幕「深色」：UIAppearanceDark。外观编号约定 any=0、dark=2
     /// （Facet 真机验证）；注册成 1 会与亮色外观槽位冲突，深色条目
     /// 写进去系统也不读。
-    public static let dark = AppearanceVariant(id: 2, name: "UIAppearanceDark", title: "深色")
+    public static let dark = AppearanceVariant(id: 2, name: "UIAppearanceDark", title: "Tối")
     /// 主屏幕「着色」：IconServices 的 ISAppearanceTintable（编号由资源目录自行分配）。
-    public static let tinted = AppearanceVariant(id: 6, name: "ISAppearanceTintable", title: "着色")
+    public static let tinted = AppearanceVariant(id: 6, name: "ISAppearanceTintable", title: "Tô màu")
 
     public static let all: [AppearanceVariant] = [.dark, .tinted]
 }
