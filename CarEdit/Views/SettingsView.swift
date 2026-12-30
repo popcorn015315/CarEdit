@@ -34,6 +34,7 @@ struct SettingsView: View {
                 ScrollView {
                     VStack(spacing: 14) {
                         aboutCard
+                        lisaCard
                         licenseCard
                         Text(L("Made for sideloading · 不收集任何数据"))
                             .font(.system(size: 11, design: .rounded))
@@ -80,6 +81,24 @@ struct SettingsView: View {
         .padding(.vertical, 20)
         .glassPanel(cornerRadius: 24)
         .cardStroke(24)
+    }
+
+    /// Lisa card (Vu fork): Lisa handles dark icons on-device for anh Vũ.
+    /// No network, no AI API — Vision foreground masking runs locally.
+    private var lisaCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SectionTitleRow(title: "Lisa 🦊", systemImage: "sparkles")
+            Text("Lisa xử lý icon tối trên máy cho anh Vũ. Icon tối được tạo ngay trên iPhone bằng Vision, không gửi ảnh đi đâu, không dùng AI qua mạng.")
+                .font(.system(size: 12, design: .rounded))
+                .foregroundStyle(Theme.textSecondary)
+                .lineSpacing(2)
+            tip("1", "App nào chưa có icon tối, anh mở app đó trong CarEdit và bấm tạo icon tối, Lisa xử lý trên máy.")
+            tip("2", "App nào máy làm chưa đẹp, anh gửi icon cho Lisa qua chat, Lisa làm xong gửi lại để anh nhập vào CarEdit áp dụng.")
+            tip("3", "Cập nhật app từ App Store sẽ mất icon đã sửa, anh vào CarEdit áp lại là được.")
+        }
+        .padding(16)
+        .glassPanel(cornerRadius: 22)
+        .cardStroke(22)
     }
 
     private var diagnosticsCard: some View {
