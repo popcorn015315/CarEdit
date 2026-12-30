@@ -88,7 +88,7 @@ struct SettingsView: View {
     private var lisaCard: some View {
         VStack(alignment: .leading, spacing: 10) {
             SectionTitleRow(title: "Lisa 🦊", systemImage: "sparkles")
-            Text("Lisa xử lý icon tối trên máy cho anh Vũ. Icon tối được tạo ngay trên iPhone bằng Vision, không gửi ảnh đi đâu, không dùng AI qua mạng.")
+            Text("Lisa xử lý icon tối trên máy cho anh Vũ. Icon tối được tạo ngay trên iPhone bằng Vision kết hợp giữ chi tiết nhỏ (dấu chấm, nét mảnh, chữ nhỏ), không gửi ảnh đi đâu, không dùng AI qua mạng.")
                 .font(.system(size: 12, design: .rounded))
                 .foregroundStyle(Theme.textSecondary)
                 .lineSpacing(2)
