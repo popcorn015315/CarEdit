@@ -54,10 +54,7 @@ enum Theme {
         light: Color.white
     )
     /// Frosted chrome (section headers) that has to stay readable while content scrolls under it.
-    static let chrome = adaptive(
-        dark: Color(red: 0.035, green: 0.045, blue: 0.085).opacity(0.55),
-        light: Color(red: 0.96, green: 0.97, blue: 1.0).opacity(0.72)
-    )
+    static let chrome = Color.black.opacity(0.55)
 
     static var accentGradient: LinearGradient {
         LinearGradient(colors: [accent, accentDeep], startPoint: .topLeading, endPoint: .bottomTrailing)
@@ -66,8 +63,9 @@ enum Theme {
 
 // MARK: - Background
 
-/// Soft "aurora" backdrop. Dark: deep navy with two blurred colour clouds.
-/// Light: near-white with pastel clouds, so the glass surfaces above it read as frosted glass.
+/// True-black backdrop (Vu fork) with very subtle blurred colour clouds,
+/// so Liquid Glass surfaces read as frosted glass over black. The app is
+/// locked to dark appearance (UIUserInterfaceStyle=Dark).
 struct AuroraBackground: View {
     @Environment(\.colorScheme) private var scheme
 
@@ -78,24 +76,22 @@ struct AuroraBackground: View {
             let w = geo.size.width
             let h = geo.size.height
             ZStack {
-                (isDark
-                    ? Color(red: 0.035, green: 0.045, blue: 0.085)
-                    : Color(red: 0.955, green: 0.965, blue: 1.0))
+                Color.black
 
                 Circle()
-                    .fill(Theme.accent.opacity(isDark ? 0.55 : 0.30))
+                    .fill(Theme.accent.opacity(0.22))
                     .frame(width: w * 1.05, height: w * 1.05)
                     .blur(radius: 140)
                     .offset(x: -w * 0.28, y: -h * 0.30)
 
                 Circle()
-                    .fill(Theme.mint.opacity(isDark ? 0.28 : 0.24))
+                    .fill(Theme.mint.opacity(0.12))
                     .frame(width: w * 0.9, height: w * 0.9)
                     .blur(radius: 150)
                     .offset(x: w * 0.34, y: -h * 0.18)
 
                 Circle()
-                    .fill((isDark ? Theme.accentDeep : Theme.amber).opacity(isDark ? 0.45 : 0.18))
+                    .fill(Theme.accentDeep.opacity(0.18))
                     .frame(width: w * 0.85, height: w * 0.85)
                     .blur(radius: 160)
                     .offset(x: w * 0.10, y: h * 0.42)

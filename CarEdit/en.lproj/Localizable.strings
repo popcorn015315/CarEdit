@@ -14,9 +14,9 @@
 "App 图标" = "App Icon";
 "App 自带 · 点击替换 · %@" = "Built into app · Tap to replace · %@";
 "CAR 资源工作台" = "CAR Asset Workbench";
-"CarEdit 以 GNU GPL-3.0 授权。\n\n资源目录的解析与写入逻辑基于 Santander 与 SantanderWrappers（MIT License，© Serena）；CoreUI 私有接口声明来自同一 MIT 授权项目。\n\n「已安装 App」的沙盒访问引擎移植自 FilzaJailed27（GPL-3.0）及其内置的 Terminus（GPL-3.0，© The Terminus Team）、libgrabkernel2 与 partial（MIT）。完整许可见 App 内 LICENSE 与 Terminus LICENSE.txt。\n\n图标替换与注销桌面借鉴 huami1314/Facet（GPL-3.0）：分层图标拍平、全图标条目替换、IconServices 缓存失效、深色外观编号约定与 NeoSpring 注销兜底（经 Facet 转引 Nouvborne/Ketamine、rooootdev/neospring 等 GPL-3.0 实现）。" = "CarEdit is licensed under GNU GPL-3.0.\n\nThe asset catalog parsing and writing logic is based on Santander and SantanderWrappers (MIT License, © Serena); the CoreUI private API declarations come from the same MIT-licensed project.\n\nThe sandbox access engine for “Installed Apps” is ported from FilzaJailed27 (GPL-3.0) and its bundled Terminus (GPL-3.0, © The Terminus Team), libgrabkernel2 and partial (MIT). See LICENSE and Terminus LICENSE.txt in the app for the full licenses.\n\nIcon replacement and respring draw on huami1314/Facet (GPL-3.0): flattening layered icons, replacing all icon entries, invalidating the IconServices cache, dark appearance numbering conventions, and the NeoSpring respring fallback (via Facet citing GPL-3.0 implementations such as Nouvborne/Ketamine and rooootdev/neospring).";
-"CarEdit 协议全文" = "CarEdit License (Full Text)";
-"CarEdit 开源协议" = "CarEdit Open Source License";
+"CarEdit 以 GNU GPL-3.0 授权。\n\n资源目录的解析与写入逻辑基于 Santander 与 SantanderWrappers（MIT License，© Serena）；CoreUI 私有接口声明来自同一 MIT 授权项目。\n\n「已安装 App」的沙盒访问引擎移植自 FilzaJailed27（GPL-3.0）及其内置的 Terminus（GPL-3.0，© The Terminus Team）、libgrabkernel2 与 partial（MIT）。完整许可见 App 内 LICENSE 与 Terminus LICENSE.txt。\n\n图标替换与注销桌面借鉴 huami1314/Facet（GPL-3.0）：分层图标拍平、全图标条目替换、IconServices 缓存失效、深色外观编号约定与 NeoSpring 注销兜底（经 Facet 转引 Nouvborne/Ketamine、rooootdev/neospring 等 GPL-3.0 实现）。" = "IconEdit is licensed under GNU GPL-3.0.\n\nThe asset catalog parsing and writing logic is based on Santander and SantanderWrappers (MIT License, © Serena); the CoreUI private API declarations come from the same MIT-licensed project.\n\nThe sandbox access engine for “Installed Apps” is ported from FilzaJailed27 (GPL-3.0) and its bundled Terminus (GPL-3.0, © The Terminus Team), libgrabkernel2 and partial (MIT). See LICENSE and Terminus LICENSE.txt in the app for the full licenses.\n\nIcon replacement and respring draw on huami1314/Facet (GPL-3.0): flattening layered icons, replacing all icon entries, invalidating the IconServices cache, dark appearance numbering conventions, and the NeoSpring respring fallback (via Facet citing GPL-3.0 implementations such as Nouvborne/Ketamine and rooootdev/neospring).";
+"CarEdit 协议全文" = "IconEdit License (Full Text)";
+"CarEdit 开源协议" = "IconEdit Open Source License";
 "CoreUI 接口诊断" = "CoreUI API Diagnostics";
 "Documents 根目录" = "Documents Root";
 "Made for sideloading · 不收集任何数据" = "Made for sideloading · No data collected";
@@ -35,7 +35,7 @@
 "亮色" = "Light";
 "仅 iOS 27.0 - 27.2.1 可用，当前系统 iOS %@.%@.%@" = "Only available on iOS 27.0 - 27.2.1. Current system: iOS %@.%@.%@";
 "仅当 App 的 Info.plist 里 CFBundleIconName 指向这个图标时，系统才会读取 .car 里的外观变体；旧包通常已有该项。" = "The system only reads appearance variants in the .car when CFBundleIconName in the app's Info.plist points to this icon; older bundles usually already have it.";
-"从文件 App 导入 .car；也可以把 .car 拖进 文件 App → 我的 iPhone → CarEdit。" = "Import a .car from the Files app, or drag a .car into Files → On My iPhone → CarEdit.";
+"从文件 App 导入 .car；也可以把 .car 拖进 文件 App → 我的 iPhone → CarEdit。" = "Import a .car from the Files app, or drag a .car into Files → On My iPhone → IconEdit.";
 "从文件 App 导入，或用 AirDrop 发进来。\n导入后即可预览、替换图标并保存。" = "Import from the Files app, or send it in via AirDrop.\nOnce imported, you can preview, replace icons, and save.";
 "从相册选择图片" = "Choose Image from Photos";
 "会用这份资料库副本替换 App 包里的原 .car，并破坏它的资源签名；原文件会先备份，可在「已安装 App」页的图标卡片里用「恢复原始 car」恢复。写回后需要重启设备生效。" = "This will replace the original .car in the app bundle with this library copy and break its resource signature. The original file is backed up first and can be restored with “Restore original .car” on the icon card on the “Installed Apps” page. A device restart is required after writing back.";
@@ -158,7 +158,7 @@
 "应用图标" = "App Icons";
 "建议先杀掉 %@ 的进程。写入会替换 App 包里的 %@ 并破坏它的资源签名；原始 .car 已自动备份，可用「恢复原始 car」恢复。写回后需要重启设备才能看到新图标。" = "It is recommended to kill %@'s process first. Writing will replace %@ in the app bundle and break its resource signature; the original .car has been backed up automatically and can be restored with “Restore original .car”. Restart the device after writing back to see the new icon.";
 "开" = "On";
-"开启后可以列出 /var/containers/Bundle/Application 里的已安装 App，并把它们包内的 Assets.car 等资源目录复制进 CarEdit 打开。" = "Once enabled, CarEdit can list installed apps in /var/containers/Bundle/Application and copy asset catalogs such as Assets.car from their bundles into CarEdit to open.";
+"开启后可以列出 /var/containers/Bundle/Application 里的已安装 App，并把它们包内的 Assets.car 等资源目录复制进 CarEdit 打开。" = "Once enabled, IconEdit can list installed apps in /var/containers/Bundle/Application and copy asset catalogs such as Assets.car from their bundles into IconEdit to open.";
 "开启失败" = "Failed to Enable";
 "开启访问" = "Enable Access";
 "开源许可" = "Open Source Licenses";
@@ -200,7 +200,7 @@
 "支持替换图片" = "Image replacement supported";
 "数据大小" = "Data Size";
 "文件保存在本机 App 内，不会上传。修改前建议先导出一份原始 .car 备份。" = "Files are stored in the app on this device and are not uploaded. Export a backup of the original .car before modifying.";
-"文件共享与就地打开都显示「开」时，文件 App → 浏览 → 我的 iPhone 里才会出现 CarEdit。若分享后「最近 openURL」一直是「尚未收到」，说明 iOS 没把文件交给 CarEdit；可把 .car 拖进 文件 App → 我的 iPhone → CarEdit，回到 App 会自动导入。" = "CarEdit appears in Files → Browse → On My iPhone only when both File Sharing and Open in Place show “On”. If “Latest openURL” stays “Not received yet” after sharing, iOS did not hand the file to CarEdit; drag the .car into Files → On My iPhone → CarEdit, and it will import automatically when you return to the app.";
+"文件共享与就地打开都显示「开」时，文件 App → 浏览 → 我的 iPhone 里才会出现 CarEdit。若分享后「最近 openURL」一直是「尚未收到」，说明 iOS 没把文件交给 CarEdit；可把 .car 拖进 文件 App → 我的 iPhone → CarEdit，回到 App 会自动导入。" = "IconEdit appears in Files → Browse → On My iPhone only when both File Sharing and Open in Place show “On”. If “Latest openURL” stays “Not received yet” after sharing, iOS did not hand the file to IconEdit; drag the .car into Files → On My iPhone → IconEdit, and it will import automatically when you return to the app.";
 "文件共享（UIFileSharingEnabled）" = "File Sharing (UIFileSharingEnabled)";
 "文件大小" = "File Size";
 "文件将从 App 的资料库中移除，此操作无法撤销。" = "The file will be removed from the app's library. This cannot be undone.";
@@ -240,7 +240,7 @@
 "未运行" = "Not Running";
 "本地抠图生成深色图标" = "Generate Dark Icon with Local Subject Cutout";
 "本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "On-device matting: Vision lifts the subject out of the light icon and composites it on a deep-gray gradient. Nothing leaves the device; best for simple icons. Tap Apply to write the dark slot; the original .car is backed up first.";
-"本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Valid until the next reboot. Reopening CarEdit reuses the token automatically; you don't need to run the engine again.";
+"本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Valid until the next reboot. Reopening IconEdit reuses the token automatically; you don't need to run the engine again.";
 "本次日志" = "This Session's Log";
 "查看日志" = "View Log";
 "查看详情" = "View Details";
@@ -249,10 +249,10 @@
 "检测：图标可替换，car 内共 %@ 个图标条目（可替换像素条目 %@ · 深色 %@ · 着色 %@ · 备用/其他 %@），改亮色全部替换非深色条目。%@" = "Check: icon is replaceable. The .car contains %@ icon entries in total (replaceable pixel entries %@ · dark %@ · tinted %@ · alternate/other %@). Changing the light icon replaces all non-dark entries. %@";
 "模型名" = "Model Name";
 "正在写入 .car…" = "Writing .car…";
-"正在写回 %@ 的 App 包…\n请保持 CarEdit 在前台" = "Writing back to %@'s app bundle…\nKeep CarEdit in the foreground";
-"正在写回 App 包…\n请保持 CarEdit 在前台" = "Writing back to app bundle…\nKeep CarEdit in the foreground";
+"正在写回 %@ 的 App 包…\n请保持 CarEdit 在前台" = "Writing back to %@'s app bundle…\nKeep IconEdit in the foreground";
+"正在写回 App 包…\n请保持 CarEdit 在前台" = "Writing back to app bundle…\nKeep IconEdit in the foreground";
 "正在准备内核访问，请勿离开此页面…" = "Preparing kernel access. Please stay on this page…";
-"正在备份原始 car 并直接修改 %@…\n请保持 CarEdit 在前台" = "Backing up the original .car and directly modifying %@…\nKeep CarEdit in the foreground";
+"正在备份原始 car 并直接修改 %@…\n请保持 CarEdit 在前台" = "Backing up the original .car and directly modifying %@…\nKeep IconEdit in the foreground";
 "正在导入…" = "Importing…";
 "正在导出图片…" = "Exporting images…";
 "正在恢复原始 car…" = "Restoring original .car…";
@@ -283,7 +283,7 @@
 "清除缓存" = "Clear Cache";
 "清除缓存（含原始备份）" = "Clear Cache (Including Original Backups)";
 "点「应用」后直接修改已安装 App：替换浅色图标的全部基础尺寸，修改前自动备份原始 car，可随时恢复。深色图标不受影响，建议先杀掉目标 App。" = "After tapping “Apply”, the installed app is modified directly: all base sizes of the light icon are replaced, the original .car is backed up automatically before modifying, and it can be restored anytime. The dark icon is unaffected. It is recommended to kill the target app first.";
-"点上方「导入」从文件 App 选择 .car 文件；也可以在其他 App 里把 .car 分享到 CarEdit，或把文件放进 CarEdit 的 Documents 文件夹。导入的 .car 只在导入页面显示。" = "Tap “Import” above to choose a .car file from the Files app; you can also share a .car to CarEdit from another app, or put the file in CarEdit's Documents folder. Imported .car files only appear on the Import page.";
+"点上方「导入」从文件 App 选择 .car 文件；也可以在其他 App 里把 .car 分享到 CarEdit，或把文件放进 CarEdit 的 Documents 文件夹。导入的 .car 只在导入页面显示。" = "Tap “Import” above to choose a .car file from the Files app; you can also share a .car to IconEdit from another app, or put the file in IconEdit's Documents folder. Imported .car files only appear on the Import page.";
 "点击替换 · %@" = "Tap to replace · %@";
 "点开任一图标 / 图片，用相册里的新图替换，自动写回 .car。" = "Open any icon / image and replace it with a new image from Photos; it is written back to the .car automatically.";
 "点开文件浏览全部资源，支持搜索与按类型筛选。" = "Open a file to browse all assets, with search and filtering by type.";
@@ -337,6 +337,6 @@
 "重新读取" = "Reload";
 "重试" = "Retry";
 "颜色" = "Color";
-"首次开启需要联网下载对应系统的 kernelcache（约 1–3 分钟），期间请保持 CarEdit 在前台；同一次开机内再次使用会直接复用令牌。" = "First-time enabling requires downloading the kernelcache for your system over the network (about 1–3 minutes). Keep CarEdit in the foreground during this; within the same boot session, later uses reuse the token directly.";
+"首次开启需要联网下载对应系统的 kernelcache（约 1–3 分钟），期间请保持 CarEdit 在前台；同一次开机内再次使用会直接复用令牌。" = "First-time enabling requires downloading the kernelcache for your system over the network (about 1–3 minutes). Keep IconEdit in the foreground during this; within the same boot session, later uses reuse the token directly.";
 "首页" = "Home";
 "，深色还需桌面图标外观设为深色或自动、且系统处于深色" = ", and for dark, the Home Screen icon appearance must also be set to Dark or Automatic with the system in Dark Mode";

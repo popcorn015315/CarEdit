@@ -64,7 +64,7 @@ struct SettingsView: View {
                     .foregroundStyle(.white)
             }
             VStack(spacing: 3) {
-                Text("CarEdit")
+                Text("IconEdit")
                     .font(.system(size: 21, weight: .bold, design: .rounded))
                     .foregroundStyle(Theme.textPrimary)
                 Text(String(format: L("版本 %@ · %@"), "\(version)", "\(sdk)"))
@@ -92,9 +92,9 @@ struct SettingsView: View {
                 .font(.system(size: 12, design: .rounded))
                 .foregroundStyle(Theme.textSecondary)
                 .lineSpacing(2)
-            tip("1", "App nào chưa có icon tối, anh mở app đó trong CarEdit và bấm tạo icon tối, Lisa xử lý trên máy.")
-            tip("2", "App nào máy làm chưa đẹp, anh gửi icon cho Lisa qua chat, Lisa làm xong gửi lại để anh nhập vào CarEdit áp dụng.")
-            tip("3", "Cập nhật app từ App Store sẽ mất icon đã sửa, anh vào CarEdit áp lại là được.")
+            tip("1", "App nào chưa có icon tối, anh mở app đó trong IconEdit và bấm tạo icon tối, Lisa xử lý trên máy.")
+            tip("2", "App nào máy làm chưa đẹp, anh gửi icon cho Lisa qua chat, Lisa làm xong gửi lại để anh nhập vào IconEdit áp dụng.")
+            tip("3", "Cập nhật app từ App Store sẽ mất icon đã sửa, anh vào IconEdit áp lại là được.")
         }
         .padding(16)
         .glassPanel(cornerRadius: 22)

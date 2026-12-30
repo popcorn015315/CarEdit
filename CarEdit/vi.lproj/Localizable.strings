@@ -14,9 +14,9 @@
 "App 图标" = "Biểu tượng App";
 "App 自带 · 点击替换 · %@" = "Có sẵn trong App · Chạm để thay · %@";
 "CAR 资源工作台" = "Bàn làm việc tài nguyên CAR";
-"CarEdit 以 GNU GPL-3.0 授权。\n\n资源目录的解析与写入逻辑基于 Santander 与 SantanderWrappers（MIT License，© Serena）；CoreUI 私有接口声明来自同一 MIT 授权项目。\n\n「已安装 App」的沙盒访问引擎移植自 FilzaJailed27（GPL-3.0）及其内置的 Terminus（GPL-3.0，© The Terminus Team）、libgrabkernel2 与 partial（MIT）。完整许可见 App 内 LICENSE 与 Terminus LICENSE.txt。\n\n图标替换与注销桌面借鉴 huami1314/Facet（GPL-3.0）：分层图标拍平、全图标条目替换、IconServices 缓存失效、深色外观编号约定与 NeoSpring 注销兜底（经 Facet 转引 Nouvborne/Ketamine、rooootdev/neospring 等 GPL-3.0 实现）。" = "CarEdit được cấp phép theo GNU GPL-3.0.\n\nLogic phân tích và ghi danh mục tài nguyên dựa trên Santander và SantanderWrappers (MIT License, © Serena); khai báo giao diện riêng CoreUI đến từ cùng dự án cấp phép MIT.\n\nEngine truy cập sandbox cho “App đã cài” được chuyển từ FilzaJailed27 (GPL-3.0) cùng Terminus tích hợp (GPL-3.0, © The Terminus Team), libgrabkernel2 và partial (MIT). Xem giấy phép đầy đủ trong LICENSE của App và Terminus LICENSE.txt.\n\nThay biểu tượng và respring tham khảo huami1314/Facet (GPL-3.0): làm phẳng biểu tượng nhiều lớp, thay mọi mục biểu tượng, vô hiệu hóa bộ nhớ đệm IconServices, quy ước đánh số giao diện tối và respring dự phòng NeoSpring (qua Facet trích dẫn các triển khai GPL-3.0 như Nouvborne/Ketamine, rooootdev/neospring).";
-"CarEdit 协议全文" = "Toàn văn giấy phép CarEdit";
-"CarEdit 开源协议" = "Giấy phép mã nguồn mở CarEdit";
+"CarEdit 以 GNU GPL-3.0 授权。\n\n资源目录的解析与写入逻辑基于 Santander 与 SantanderWrappers（MIT License，© Serena）；CoreUI 私有接口声明来自同一 MIT 授权项目。\n\n「已安装 App」的沙盒访问引擎移植自 FilzaJailed27（GPL-3.0）及其内置的 Terminus（GPL-3.0，© The Terminus Team）、libgrabkernel2 与 partial（MIT）。完整许可见 App 内 LICENSE 与 Terminus LICENSE.txt。\n\n图标替换与注销桌面借鉴 huami1314/Facet（GPL-3.0）：分层图标拍平、全图标条目替换、IconServices 缓存失效、深色外观编号约定与 NeoSpring 注销兜底（经 Facet 转引 Nouvborne/Ketamine、rooootdev/neospring 等 GPL-3.0 实现）。" = "IconEdit được cấp phép theo GNU GPL-3.0.\n\nLogic phân tích và ghi danh mục tài nguyên dựa trên Santander và SantanderWrappers (MIT License, © Serena); khai báo giao diện riêng CoreUI đến từ cùng dự án cấp phép MIT.\n\nEngine truy cập sandbox cho “App đã cài” được chuyển từ FilzaJailed27 (GPL-3.0) cùng Terminus tích hợp (GPL-3.0, © The Terminus Team), libgrabkernel2 và partial (MIT). Xem giấy phép đầy đủ trong LICENSE của App và Terminus LICENSE.txt.\n\nThay biểu tượng và respring tham khảo huami1314/Facet (GPL-3.0): làm phẳng biểu tượng nhiều lớp, thay mọi mục biểu tượng, vô hiệu hóa bộ nhớ đệm IconServices, quy ước đánh số giao diện tối và respring dự phòng NeoSpring (qua Facet trích dẫn các triển khai GPL-3.0 như Nouvborne/Ketamine, rooootdev/neospring).";
+"CarEdit 协议全文" = "Toàn văn giấy phép IconEdit";
+"CarEdit 开源协议" = "Giấy phép mã nguồn mở IconEdit";
 "CoreUI 接口诊断" = "Chẩn đoán giao diện CoreUI";
 "Documents 根目录" = "Thư mục gốc Documents";
 "Made for sideloading · 不收集任何数据" = "Made for sideloading · Không thu thập dữ liệu";
@@ -35,7 +35,7 @@
 "亮色" = "Sáng";
 "仅 iOS 27.0 - 27.2.1 可用，当前系统 iOS %@.%@.%@" = "Chỉ khả dụng trên iOS 27.0 - 27.2.1; hệ thống hiện tại iOS %@.%@.%@";
 "仅当 App 的 Info.plist 里 CFBundleIconName 指向这个图标时，系统才会读取 .car 里的外观变体；旧包通常已有该项。" = "Chỉ khi CFBundleIconName trong Info.plist của App trỏ tới biểu tượng này, hệ thống mới đọc biến thể giao diện trong .car; gói cũ thường đã có mục này.";
-"从文件 App 导入 .car；也可以把 .car 拖进 文件 App → 我的 iPhone → CarEdit。" = "Nhập .car từ App Tệp; hoặc kéo .car vào App Tệp → iPhone của tôi → CarEdit.";
+"从文件 App 导入 .car；也可以把 .car 拖进 文件 App → 我的 iPhone → CarEdit。" = "Nhập .car từ App Tệp; hoặc kéo .car vào App Tệp → iPhone của tôi → IconEdit.";
 "从文件 App 导入，或用 AirDrop 发进来。\n导入后即可预览、替换图标并保存。" = "Nhập từ App Tệp, hoặc gửi qua AirDrop.\nSau khi nhập có thể xem trước, thay biểu tượng và lưu.";
 "从相册选择图片" = "Chọn ảnh từ thư viện ảnh";
 "会用这份资料库副本替换 App 包里的原 .car，并破坏它的资源签名；原文件会先备份，可在「已安装 App」页的图标卡片里用「恢复原始 car」恢复。写回后需要重启设备生效。" = "Sẽ dùng bản sao trong thư viện này thay .car gốc trong gói App và phá chữ ký tài nguyên của nó; file gốc sẽ sao lưu trước, có thể khôi phục bằng “Khôi phục .car gốc” trong thẻ biểu tượng ở trang “App đã cài”. Sau khi ghi lại cần khởi động lại thiết bị để có hiệu lực.";
@@ -158,7 +158,7 @@
 "应用图标" = "Biểu tượng ứng dụng";
 "建议先杀掉 %@ 的进程。写入会替换 App 包里的 %@ 并破坏它的资源签名；原始 .car 已自动备份，可用「恢复原始 car」恢复。写回后需要重启设备才能看到新图标。" = "Nên tắt tiến trình của %@ trước. Việc ghi sẽ thay %@ trong gói App và phá chữ ký tài nguyên của nó; .car gốc đã tự động sao lưu, có thể dùng “Khôi phục .car gốc” để khôi phục. Sau khi ghi lại cần khởi động lại thiết bị mới thấy biểu tượng mới.";
 "开" = "Bật";
-"开启后可以列出 /var/containers/Bundle/Application 里的已安装 App，并把它们包内的 Assets.car 等资源目录复制进 CarEdit 打开。" = "Sau khi bật có thể liệt kê App đã cài trong /var/containers/Bundle/Application, và sao chép danh mục tài nguyên như Assets.car trong gói của chúng vào CarEdit để mở.";
+"开启后可以列出 /var/containers/Bundle/Application 里的已安装 App，并把它们包内的 Assets.car 等资源目录复制进 CarEdit 打开。" = "Sau khi bật có thể liệt kê App đã cài trong /var/containers/Bundle/Application, và sao chép danh mục tài nguyên như Assets.car trong gói của chúng vào IconEdit để mở.";
 "开启失败" = "Bật thất bại";
 "开启访问" = "Bật truy cập";
 "开源许可" = "Giấy phép mã nguồn mở";
@@ -200,7 +200,7 @@
 "支持替换图片" = "Hỗ trợ thay ảnh";
 "数据大小" = "Kích thước dữ liệu";
 "文件保存在本机 App 内，不会上传。修改前建议先导出一份原始 .car 备份。" = "File lưu trong App trên máy, không tải lên. Trước khi sửa nên xuất một bản sao lưu .car gốc trước.";
-"文件共享与就地打开都显示「开」时，文件 App → 浏览 → 我的 iPhone 里才会出现 CarEdit。若分享后「最近 openURL」一直是「尚未收到」，说明 iOS 没把文件交给 CarEdit；可把 .car 拖进 文件 App → 我的 iPhone → CarEdit，回到 App 会自动导入。" = "Khi chia sẻ file và mở tại chỗ đều hiển thị “Bật”, CarEdit mới xuất hiện trong App Tệp → Duyệt → iPhone của tôi. Nếu sau khi chia sẻ “openURL gần đây” luôn là “Chưa nhận được”, nghĩa là iOS chưa giao file cho CarEdit; có thể kéo .car vào App Tệp → iPhone của tôi → CarEdit, quay lại App sẽ tự nhập.";
+"文件共享与就地打开都显示「开」时，文件 App → 浏览 → 我的 iPhone 里才会出现 CarEdit。若分享后「最近 openURL」一直是「尚未收到」，说明 iOS 没把文件交给 CarEdit；可把 .car 拖进 文件 App → 我的 iPhone → CarEdit，回到 App 会自动导入。" = "Khi chia sẻ file và mở tại chỗ đều hiển thị “Bật”, IconEdit mới xuất hiện trong App Tệp → Duyệt → iPhone của tôi. Nếu sau khi chia sẻ “openURL gần đây” luôn là “Chưa nhận được”, nghĩa là iOS chưa giao file cho IconEdit; có thể kéo .car vào App Tệp → iPhone của tôi → IconEdit, quay lại App sẽ tự nhập.";
 "文件共享（UIFileSharingEnabled）" = "Chia sẻ file (UIFileSharingEnabled)";
 "文件大小" = "Kích thước file";
 "文件将从 App 的资料库中移除，此操作无法撤销。" = "File sẽ bị xóa khỏi thư viện của App; thao tác này không thể hoàn tác.";
@@ -240,7 +240,7 @@
 "未运行" = "Chưa chạy";
 "本地抠图生成深色图标" = "Cắt chủ thể tại máy tạo biểu tượng tối";
 "本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "Tách nền trên máy: dùng Vision của hệ thống tách chủ thể khỏi icon sáng, ghép lên nền xám đậm, không dùng mạng, không gửi ảnh đi đâu; hợp với icon đơn giản. Tạo xong chạm “Áp dụng” để ghi vào ô icon tối, .car gốc được tự sao lưu trước khi sửa.";
-"本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Có hiệu lực trong lần khởi động này. Mở lại CarEdit sẽ tự dùng lại token, không cần chạy lại engine.";
+"本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Có hiệu lực trong lần khởi động này. Mở lại IconEdit sẽ tự dùng lại token, không cần chạy lại engine.";
 "本次日志" = "Nhật ký lần này";
 "查看日志" = "Xem nhật ký";
 "查看详情" = "Xem chi tiết";
@@ -249,10 +249,10 @@
 "检测：图标可替换，car 内共 %@ 个图标条目（可替换像素条目 %@ · 深色 %@ · 着色 %@ · 备用/其他 %@），改亮色全部替换非深色条目。%@" = "Kiểm tra: biểu tượng có thể thay, trong car có tổng %@ mục biểu tượng (mục pixel có thể thay %@ · tối %@ · nhuộm màu %@ · dự phòng/khác %@); sửa sáng sẽ thay mọi mục không phải tối. %@";
 "模型名" = "Tên mô hình";
 "正在写入 .car…" = "Đang ghi .car…";
-"正在写回 %@ 的 App 包…\n请保持 CarEdit 在前台" = "Đang ghi lại vào gói App của %@…\nHãy giữ CarEdit ở tiền cảnh";
-"正在写回 App 包…\n请保持 CarEdit 在前台" = "Đang ghi lại vào gói App…\nHãy giữ CarEdit ở tiền cảnh";
+"正在写回 %@ 的 App 包…\n请保持 CarEdit 在前台" = "Đang ghi lại vào gói App của %@…\nHãy giữ IconEdit ở tiền cảnh";
+"正在写回 App 包…\n请保持 CarEdit 在前台" = "Đang ghi lại vào gói App…\nHãy giữ IconEdit ở tiền cảnh";
 "正在准备内核访问，请勿离开此页面…" = "Đang chuẩn bị truy cập nhân, đừng rời trang này…";
-"正在备份原始 car 并直接修改 %@…\n请保持 CarEdit 在前台" = "Đang sao lưu .car gốc và sửa trực tiếp %@…\nHãy giữ CarEdit ở tiền cảnh";
+"正在备份原始 car 并直接修改 %@…\n请保持 CarEdit 在前台" = "Đang sao lưu .car gốc và sửa trực tiếp %@…\nHãy giữ IconEdit ở tiền cảnh";
 "正在导入…" = "Đang nhập…";
 "正在导出图片…" = "Đang xuất ảnh…";
 "正在恢复原始 car…" = "Đang khôi phục .car gốc…";
@@ -283,7 +283,7 @@
 "清除缓存" = "Xóa bộ nhớ đệm";
 "清除缓存（含原始备份）" = "Xóa bộ nhớ đệm (gồm sao lưu gốc)";
 "点「应用」后直接修改已安装 App：替换浅色图标的全部基础尺寸，修改前自动备份原始 car，可随时恢复。深色图标不受影响，建议先杀掉目标 App。" = "Chạm “Áp dụng” sẽ sửa trực tiếp App đã cài: thay mọi kích thước cơ bản của biểu tượng sáng; trước khi sửa tự động sao lưu .car gốc, khôi phục bất cứ lúc nào. Biểu tượng tối không bị ảnh hưởng; nên tắt App đích trước.";
-"点上方「导入」从文件 App 选择 .car 文件；也可以在其他 App 里把 .car 分享到 CarEdit，或把文件放进 CarEdit 的 Documents 文件夹。导入的 .car 只在导入页面显示。" = "Chạm “Nhập” phía trên để chọn file .car từ App Tệp; hoặc chia sẻ .car sang CarEdit trong App khác, hoặc đặt file vào thư mục Documents của CarEdit. .car đã nhập chỉ hiển thị ở trang nhập.";
+"点上方「导入」从文件 App 选择 .car 文件；也可以在其他 App 里把 .car 分享到 CarEdit，或把文件放进 CarEdit 的 Documents 文件夹。导入的 .car 只在导入页面显示。" = "Chạm “Nhập” phía trên để chọn file .car từ App Tệp; hoặc chia sẻ .car sang IconEdit trong App khác, hoặc đặt file vào thư mục Documents của IconEdit. .car đã nhập chỉ hiển thị ở trang nhập.";
 "点击替换 · %@" = "Chạm để thay · %@";
 "点开任一图标 / 图片，用相册里的新图替换，自动写回 .car。" = "Mở bất kỳ biểu tượng / ảnh nào, dùng ảnh mới trong thư viện ảnh để thay, tự ghi lại vào .car.";
 "点开文件浏览全部资源，支持搜索与按类型筛选。" = "Mở file để duyệt mọi tài nguyên, hỗ trợ tìm kiếm và lọc theo loại.";
@@ -337,6 +337,6 @@
 "重新读取" = "Đọc lại";
 "重试" = "Thử lại";
 "颜色" = "Màu sắc";
-"首次开启需要联网下载对应系统的 kernelcache（约 1–3 分钟），期间请保持 CarEdit 在前台；同一次开机内再次使用会直接复用令牌。" = "Lần bật đầu tiên cần nối mạng tải kernelcache của hệ thống tương ứng (khoảng 1–3 phút); trong lúc đó hãy giữ CarEdit ở tiền cảnh; dùng lại trong cùng lần khởi động sẽ dùng lại token trực tiếp.";
+"首次开启需要联网下载对应系统的 kernelcache（约 1–3 分钟），期间请保持 CarEdit 在前台；同一次开机内再次使用会直接复用令牌。" = "Lần bật đầu tiên cần nối mạng tải kernelcache của hệ thống tương ứng (khoảng 1–3 phút); trong lúc đó hãy giữ IconEdit ở tiền cảnh; dùng lại trong cùng lần khởi động sẽ dùng lại token trực tiếp.";
 "首页" = "Trang chủ";
 "，深色还需桌面图标外观设为深色或自动、且系统处于深色" = ", với tối còn cần giao diện biểu tượng màn hình chính đặt là tối hoặc tự động, và hệ thống đang ở chế độ tối";
