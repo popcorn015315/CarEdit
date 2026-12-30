@@ -1,0 +1,46 @@
+workflows:
+  caredit-unsigned-ipa:
+    name: CarEdit unsigned IPA (Vu fork)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Install XcodeGen
+        script: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen version
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+      - name: Generate project
+        script: xcodegen generate
+      - name: Archive unsigned
+        script: |
+          mkdir -p build
+          xcodebuild archive \
+            -project CarEdit.xcodeproj \
+            -scheme CarEdit \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/CarEdit.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+      - name: Package IPA
+        script: |
+          set -e
+          APP="build/CarEdit.xcarchive/Products/Applications/CarEdit.app"
+          test -d "$APP"
+          rm -rf build/Payload
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/CarEdit.app
+          rm -rf build/Payload/CarEdit.app/_CodeSignature
+          codesign --force --sign - --timestamp=none build/Payload/CarEdit.app || true
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' build/Payload/CarEdit.app/Info.plist
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' build/Payload/CarEdit.app/Info.plist
+          (cd build && zip -qry CarEdit-vu-unsigned.ipa Payload)
+          ls -l build/CarEdit-vu-unsigned.ipa
+          shasum -a 256 build/CarEdit-vu-unsigned.ipa
+          md5 build/CarEdit-vu-unsigned.ipa
+    artifacts:
+      - build/*.ipa

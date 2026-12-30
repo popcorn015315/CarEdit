@@ -181,7 +181,7 @@
 "扫描完成：%@ 个 App" = "Scan complete: %@ apps";
 "找不到 SpringBoard 进程（沙盒隐藏了进程列表）" = "SpringBoard process not found (the sandbox hides the process list)";
 "找不到要写入的文件：%@" = "File to write not found: %@";
-"抠图失败，这个图标可能没有明确主体，试试 AI 生成或相册选图" = "Subject cutout failed; this icon may not have a clear subject. Try AI generation or choosing an image from Photos.";
+"抠图失败，这个图标可能没有明确主体，试试 AI 生成或相册选图" = "Matting failed; this icon may have no clear subject. Try picking an image from Photos";
 "报告同时保存在 Documents/CarEdit Logs，可通过「文件」App 取走。" = "Reports are also saved in Documents/CarEdit Logs and can be retrieved via the Files app.";
 "换一张" = "Use Another";
 "换一张图片" = "Use Another Image";
@@ -239,7 +239,7 @@
 "未能读取协议文件。" = "Could not read the license file.";
 "未运行" = "Not Running";
 "本地抠图生成深色图标" = "Generate Dark Icon with Local Subject Cutout";
-"本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "Local subject cutout: uses the system API to cut out the subject of the light icon and place it on a dark gray gradient background. It works offline but has limitations and only suits simple icons.\nAI generation: sends the light icon to the API configured in Settings to be redrawn. After generating, tap “Apply” to write it into the dark slot; the original .car is backed up automatically before modifying.";
+"本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "On-device matting: Vision lifts the subject out of the light icon and composites it on a deep-gray gradient. Nothing leaves the device; best for simple icons. Tap Apply to write the dark slot; the original .car is backed up first.";
 "本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Valid until the next reboot. Reopening CarEdit reuses the token automatically; you don't need to run the engine again.";
 "本次日志" = "This Session's Log";
 "查看日志" = "View Log";

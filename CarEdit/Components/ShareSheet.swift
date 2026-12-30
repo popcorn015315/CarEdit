@@ -58,7 +58,7 @@ enum SharePresenter {
 
 extension UTType {
     /// Our own imported type so the document picker can be limited to `.car` files.
-    static let carCatalog = UTType(importedAs: "com.trollstorex.caredit.car")
+    static let carCatalog = UTType(importedAs: "com.vu.caredit.car")
 }
 
 // MARK: - Toast

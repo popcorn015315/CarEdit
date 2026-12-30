@@ -9,7 +9,7 @@ import AssetCatalogKit
 final class CatalogService {
     static let shared = CatalogService()
 
-    let queue = DispatchQueue(label: "com.trollstorex.caredit.catalog", qos: .userInitiated)
+    let queue = DispatchQueue(label: "com.vu.caredit.catalog", qos: .userInitiated)
     private let thumbnailCache = NSCache<NSString, UIImage>()
     private let fileThumbnailCache = NSCache<NSString, UIImage>()
 

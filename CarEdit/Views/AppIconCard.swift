@@ -582,7 +582,6 @@ struct IconReplaceSheet: View {
     @State private var photoItem: PhotosPickerItem?
     @State private var pickedImage: UIImage?
     @State private var notice: String?
-    @State private var generating = false
 
     private var currentImage: UIImage? {
         slot == .light ? snapshot.light.image : snapshot.dark.image
@@ -700,34 +699,6 @@ struct IconReplaceSheet: View {
                 .buttonStyle(.plain)
             }
 
-            if slot == .dark {
-                Button {
-                    aiDark()
-                } label: {
-                    if generating {
-                        HStack(spacing: 8) {
-                            ProgressView().controlSize(.small)
-                            Text(L("AI 生成中…"))
-                        }
-                        .font(.system(size: 14, weight: .semibold, design: .rounded))
-                        .foregroundStyle(Theme.textPrimary)
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 46)
-                        .glassControl(cornerRadius: 23)
-                        .contentShape(Capsule())
-                    } else {
-                        Label(L("AI 生成深色图标"), systemImage: "sparkles")
-                            .font(.system(size: 14, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.textPrimary)
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 46)
-                            .glassControl(cornerRadius: 23)
-                            .contentShape(Capsule())
-                    }
-                }
-                .buttonStyle(.plain)
-                .disabled(generating)
-            }
 
             Text(explanation)
                 .font(.system(size: 11.5, design: .rounded))
@@ -772,21 +743,4 @@ struct IconReplaceSheet: View {
         pickedImage = dark
     }
 
-    /// AI generation through the user-configured image API (设置 tab).
-    private func aiDark() {
-        notice = nil
-        guard let light = snapshot.light.image else {
-            notice = L("读不到当前浅色图标")
-            return
-        }
-        generating = true
-        Task { @MainActor in
-            defer { generating = false }
-            do {
-                pickedImage = try await AISettings.generateDarkIcon(from: light)
-            } catch {
-                notice = error.localizedDescription
-            }
-        }
-    }
 }

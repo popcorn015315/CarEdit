@@ -16,9 +16,6 @@ struct SettingsView: View {
         }
     }
 
-    /// Creator / distribution channel.
-    private let creatorURL = URL(string: "https://t.me/iOS_TrollStore")!
-
     private var version: String {
         let info = Bundle.main.infoDictionary
         let short = info?["CFBundleShortVersionString"] as? String ?? "1.0"
@@ -36,7 +33,6 @@ struct SettingsView: View {
                 AuroraBackground()
                 ScrollView {
                     VStack(spacing: 14) {
-                        telegramCard
                         aboutCard
                         licenseCard
                         Text(L("Made for sideloading · 不收集任何数据"))
@@ -53,36 +49,6 @@ struct SettingsView: View {
             .navigationBarTitleDisplayMode(.large)
             .toast($toast)
         }
-    }
-
-    /// Telegram channel — first row of the 关于 tab.
-    private var telegramCard: some View {
-        Link(destination: creatorURL) {
-            HStack(spacing: 12) {
-                Image("TelegramIcon")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 42, height: 42)
-                    .clipShape(RoundedRectangle(cornerRadius: 11, style: .continuous))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(L("Telegram 巨魔商店频道"))
-                        .font(.system(size: 15, weight: .semibold, design: .rounded))
-                        .foregroundStyle(Theme.textPrimary)
-                    Text("t.me/iOS_TrollStore")
-                        .font(.system(size: 11.5, design: .rounded))
-                        .foregroundStyle(Theme.textSecondary)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "arrow.up.right")
-                    .font(.system(size: 12, weight: .semibold))
-                    .foregroundStyle(Theme.textSecondary)
-            }
-            .padding(14)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .glassPanel(cornerRadius: 20)
-            .cardStroke(20)
-        }
-        .buttonStyle(.plain)
     }
 
     private var aboutCard: some View {
@@ -316,64 +282,6 @@ struct SettingsView: View {
         .buttonStyle(.plain)
     }
 
-    // MARK: Creator
-
-    private var creatorCard: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            SectionTitleRow(title: L("创作者链接"), systemImage: "paperplane")
-
-            Button {
-                openURL(creatorURL)
-            } label: {
-                HStack(spacing: 12) {
-                    ZStack {
-                        Circle()
-                            .fill(
-                                LinearGradient(
-                                    colors: [Color(red: 0.26, green: 0.72, blue: 0.98),
-                                             Color(red: 0.13, green: 0.52, blue: 0.86)],
-                                    startPoint: .topLeading,
-                                    endPoint: .bottomTrailing
-                                )
-                            )
-                            .frame(width: 42, height: 42)
-                        Image(systemName: "paperplane.fill")
-                            .font(.system(size: 17, weight: .semibold))
-                            .foregroundStyle(.white)
-                    }
-
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(L("Telegram 巨魔商店"))
-                            .font(.system(size: 14, weight: .semibold, design: .rounded))
-                            .foregroundStyle(Theme.textPrimary)
-                        Text("t.me/iOS_TrollStore")
-                            .font(.system(size: 11.5, weight: .medium, design: .monospaced))
-                            .foregroundStyle(Theme.textTertiary)
-                    }
-
-                    Spacer(minLength: 6)
-
-                    Image(systemName: "arrow.up.right")
-                        .font(.system(size: 12, weight: .bold))
-                        .foregroundStyle(Theme.textTertiary)
-                }
-                .padding(12)
-                .background(
-                    RoundedRectangle(cornerRadius: 18, style: .continuous)
-                        .fill(Theme.cardFill)
-                )
-                .overlay(
-                    RoundedRectangle(cornerRadius: 18, style: .continuous)
-                        .strokeBorder(Theme.cardStroke, lineWidth: 0.8)
-                )
-                .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-            }
-            .buttonStyle(.plain)
-        }
-        .padding(16)
-        .glassPanel(cornerRadius: 22)
-        .cardStroke(22)
-    }
 }
 
 /// Full bundled license text (Terminus LICENSE.txt / CarEdit LICENSE),

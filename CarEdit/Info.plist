@@ -75,7 +75,7 @@
 			<string>Alternate</string>
 			<key>LSItemContentTypes</key>
 			<array>
-				<string>com.trollstorex.caredit.car</string>
+				<string>com.vu.caredit.car</string>
 				<string>public.data</string>
 			</array>
 		</dict>
@@ -84,7 +84,7 @@
 	<array>
 		<dict>
 			<key>UTTypeIdentifier</key>
-			<string>com.trollstorex.caredit.car</string>
+			<string>com.vu.caredit.car</string>
 			<key>UTTypeDescription</key>
 			<string>Asset Catalog</string>
 			<key>UTTypeConformsTo</key>

@@ -46,7 +46,7 @@ final class AppBundleWriter {
         var errorDescription: String? { message }
     }
 
-    private let queue = DispatchQueue(label: "com.trollstorex.caredit.bundle-writer", qos: .userInitiated)
+    private let queue = DispatchQueue(label: "com.vu.caredit.bundle-writer", qos: .userInitiated)
     /// A kernel session can take a while on its first run of a launch.
     private let engineTimeout: TimeInterval = 300
 

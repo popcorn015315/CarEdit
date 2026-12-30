@@ -238,7 +238,6 @@ struct LibraryView: View {
 
                     clearCacheEntry
 
-                    telegramEntry
                 }
             }
             .padding(.horizontal, 18)
@@ -448,34 +447,6 @@ struct LibraryView: View {
         AppIconImageProvider.clearAll()
         let freed = Format.bytes(copies.bytes + backups.bytes)
         toast = String(format: L("已清除缓存：工作副本 %@ 个、原始备份 %@ 个，释放 %@"), "\(copies.count)", "\(backups.count)", "\(freed)")
-    }
-
-    private var telegramEntry: some View {
-        Link(destination: URL(string: "https://t.me/iOS_TrollStore")!) {
-            HStack(spacing: 12) {
-                Image("TelegramIcon")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 42, height: 42)
-                    .clipShape(RoundedRectangle(cornerRadius: 11, style: .continuous))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(L("Telegram 巨魔商店频道"))
-                        .font(.system(size: 15, weight: .semibold, design: .rounded))
-                        .foregroundStyle(Theme.textPrimary)
-                    Text("t.me/iOS_TrollStore")
-                        .font(.system(size: 11.5, design: .rounded))
-                        .foregroundStyle(Theme.textSecondary)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "arrow.up.right")
-                    .font(.system(size: 12, weight: .semibold))
-                    .foregroundStyle(Theme.textSecondary)
-            }
-            .padding(14)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .glassPanel(cornerRadius: 20)
-        }
-        .buttonStyle(.plain)
     }
 
     private var footerNote: some View {

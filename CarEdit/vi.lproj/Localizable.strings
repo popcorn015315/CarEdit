@@ -181,7 +181,7 @@
 "扫描完成：%@ 个 App" = "Quét xong: %@ App";
 "找不到 SpringBoard 进程（沙盒隐藏了进程列表）" = "Không tìm thấy tiến trình SpringBoard (sandbox ẩn danh sách tiến trình)";
 "找不到要写入的文件：%@" = "Không tìm thấy file cần ghi: %@";
-"抠图失败，这个图标可能没有明确主体，试试 AI 生成或相册选图" = "Cắt chủ thể thất bại; biểu tượng này có thể không có chủ thể rõ ràng, hãy thử tạo bằng AI hoặc chọn ảnh từ thư viện ảnh";
+"抠图失败，这个图标可能没有明确主体，试试 AI 生成或相册选图" = "Tách nền thất bại, icon này có thể không có chủ thể rõ; thử chọn ảnh từ thư viện";
 "报告同时保存在 Documents/CarEdit Logs，可通过「文件」App 取走。" = "Báo cáo cũng lưu trong Documents/CarEdit Logs, có thể lấy qua App “Tệp”.";
 "换一张" = "Đổi ảnh khác";
 "换一张图片" = "Đổi ảnh khác";
@@ -239,7 +239,7 @@
 "未能读取协议文件。" = "Không đọc được file giấy phép.";
 "未运行" = "Chưa chạy";
 "本地抠图生成深色图标" = "Cắt chủ thể tại máy tạo biểu tượng tối";
-"本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "Cắt chủ thể tại máy: gọi API hệ thống, cắt chủ thể biểu tượng sáng, dán lên nền chuyển sắc xám đậm, không nối mạng, nhưng có hạn chế, chỉ hợp biểu tượng đơn giản.\nTạo bằng AI: gửi biểu tượng sáng tới giao diện trong cài đặt để vẽ lại. Sau khi tạo chạm “Áp dụng” ghi vào khe tối; trước khi sửa tự động sao lưu .car gốc.";
+"本地抠图：调用系统 api，抠出浅色图标主体，贴到深灰渐变底，不联网，但有局限性，只适用简单的图标。\nAI 生成：把浅色图标发到设置里的接口重新绘制。生成后点「应用」写入深色槽位，修改前自动备份原始 car。" = "Tách nền trên máy: dùng Vision của hệ thống tách chủ thể khỏi icon sáng, ghép lên nền xám đậm, không dùng mạng, không gửi ảnh đi đâu; hợp với icon đơn giản. Tạo xong chạm “Áp dụng” để ghi vào ô icon tối, .car gốc được tự sao lưu trước khi sửa.";
 "本次开机内有效。重新打开 CarEdit 会自动复用令牌，不需要重新运行引擎。" = "Có hiệu lực trong lần khởi động này. Mở lại CarEdit sẽ tự dùng lại token, không cần chạy lại engine.";
 "本次日志" = "Nhật ký lần này";
 "查看日志" = "Xem nhật ký";
